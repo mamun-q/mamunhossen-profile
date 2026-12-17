@@ -46,7 +46,7 @@ export default function Hero() {
             </div>
             <span className="glass absolute -right-3 -bottom-2 flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold text-slate-700 dark:text-slate-100">
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-soft" />
-              {profile.location[lang]}
+              {profile.fullName}
             </span>
           </motion.div>
 

@@ -9,8 +9,8 @@ export const gallery: GalleryItem[] = [
     src: profile.portraitUrl,
     thumb: profile.avatarUrl,
     alt: {
-      en: 'Limon — Mamun Hossen Limon, portrait outdoors in Jessore',
-      bn: 'লিমন — মামুন হোসেন লিমন, যশোরে বাইরের প্রতিকৃতি',
+      en: 'Md Mamun Hossen Limon',
+      bn: 'মোঃ মামুন হোসেন লিমন',
     },
     category: 'Portrait',
   },

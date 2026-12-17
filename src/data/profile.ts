@@ -21,8 +21,8 @@ export const profile = {
     'https://res.cloudinary.com/e3sdmsgs/image/upload/f_auto,q_auto/v1795376234/mv9nh8ccuq9cifxcnm2b.png',
   siteUrl: 'https://mamun-q.github.io/mamunhossen-profile/',
   intro: {
-    en: "I'm Md Mamun Hossen Limon — a builder from Jessore, Bangladesh, crafting digital products people love to use. I created MeetBook, a complete social platform, and I spend my days turning ideas into living, breathing software.",
-    bn: 'আমি মামুন হোসেন লিমন — যশোর, বাংলাদেশের একজন নির্মাতা। আমি এমন ডিজিটাল পণ্য বানাই যা মানুষ ব্যবহার করে আনন্দ পায়। আমি তৈরি করেছি MeetBook — একটি পূর্ণাঙ্গ সোশ্যাল প্ল্যাটফর্ম। আমার প্রতিদিন কাটে আইডিয়াকে জীবন্ত সফটওয়্যারে রূপ দিয়ে।',
+    en: "I'm Md Mamun Hossen Limon — a builder from Bangladesh, crafting digital products people love to use. I created MeetBook, a complete social platform, and I spend my days turning ideas into living, breathing software.",
+    bn: 'আমি মামুন হোসেন লিমন — বাংলাদেশের একজন নির্মাতা। আমি এমন ডিজিটাল পণ্য বানাই যা মানুষ ব্যবহার করে আনন্দ পায়। আমি তৈরি করেছি MeetBook — একটি পূর্ণাঙ্গ সোশ্যাল প্ল্যাটফর্ম। আমার প্রতিদিন কাটে আইডিয়াকে জীবন্ত সফটওয়্যারে রূপ দিয়ে।',
   } as LText,
 };
 
@@ -33,8 +33,8 @@ export const profileCards: ProfileCard[] = [
     icon: 'user',
     title: { en: 'About Me', bn: 'আমার সম্পর্কে' },
     body: {
-      en: "I'm Limon — Md Mamun Hossen Limon — a product builder from Jessore, Bangladesh. I imagine, design and build complete digital products, from the first spark of an idea to the live product people use every day.",
-      bn: 'আমি লিমন — মামুন হোসেন লিমন — যশোর, বাংলাদেশের একজন প্রোডাক্ট নির্মাতা। আইডিয়ার প্রথম ঝলক থেকে শুরু করে মানুষের প্রতিদিন ব্যবহার করা লাইভ পণ্য পর্যন্ত — পুরো যাত্রাটাই আমি নিজে কল্পনা করি, ডিজাইন করি, বানাই।',
+      en: "I'm Limon — Md Mamun Hossen Limon — a product builder from Bangladesh. I imagine, design and build complete digital products, from the first spark of an idea to the live product people use every day.",
+      bn: 'আমি লিমন — মামুন হোসেন লিমন — বাংলাদেশের একজন প্রোডাক্ট নির্মাতা। আইডিয়ার প্রথম ঝলক থেকে শুরু করে মানুষের প্রতিদিন ব্যবহার করা লাইভ পণ্য পর্যন্ত — পুরো যাত্রাটাই আমি নিজে কল্পনা করি, ডিজাইন করি, বানাই।',
     },
   },
   {

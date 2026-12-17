@@ -126,19 +126,6 @@ export default function ContactSection() {
                 </span>
               </a>
 
-              <div className="mt-4 flex items-center gap-3.5 rounded-2xl border border-slate-900/8 p-4 dark:border-white/10">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-brand2 text-white">
-                  <Icon name="pin" className="h-5 w-5" />
-                </span>
-                <span>
-                  <span className="block text-xs tracking-wide text-slate-500 uppercase dark:text-slate-400">
-                    {t('locationLabel')}
-                  </span>
-                  <span className="block text-sm font-semibold text-slate-800 dark:text-slate-100">
-                    {profile.location[lang]}
-                  </span>
-                </span>
-              </div>
 
               <div className="mt-6 flex flex-wrap gap-2.5">
                 {socialLinks
@@ -160,7 +147,7 @@ export default function ContactSection() {
               <div className="mt-auto pt-8">
                 <img
                   src={profile.avatarUrl}
-                  alt=""
+                  alt={profile.fullName}
                   width={480}
                   height={480}
                   loading="lazy"
