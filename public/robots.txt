@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mamun-q.github.io/mamunhossen-profile/sitemap.xml
+Sitemap: https://mamunhossen.is-a.dev/sitemap.xml
