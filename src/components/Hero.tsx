@@ -36,7 +36,7 @@ export default function Hero() {
               <div className="avatar-ring absolute inset-0 rounded-full" aria-hidden="true" />
               <img
                 src={profile.avatarUrl}
-                alt={`${profile.fullName} — portrait`}
+                alt={profile.fullName}
                 width={480}
                 height={480}
                 className="absolute inset-[3.5px] h-[calc(100%-7px)] w-[calc(100%-7px)] rounded-full border-4 border-white object-cover dark:border-ink"
