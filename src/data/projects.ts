@@ -18,7 +18,7 @@ export const projects: Project[] = [
     },
     tech: ['JavaScript', 'Supabase', 'Realtime', 'PWA', 'Cloudinary'],
     status: { en: 'Live', bn: 'লাইভ' },
-    liveUrl: 'https://mamun-q.github.io/MeetBook/',
+    liveUrl: 'https://meetbook.qd.je/',
     githubUrl: 'https://github.com/mamun-q/MeetBook',
     image:
       'https://res.cloudinary.com/e3sdmsgs/image/upload/v1795445110/meetbook/trfaijkp9rvwvlf22uiu.jpg',
@@ -59,6 +59,74 @@ export const projects: Project[] = [
     liveUrl: 'https://porashona-edu.blogspot.com/',
     gradient: '#14532d',
     monogram: 'প',
+  },
+  {
+    id: 'limon-labs',
+    name: 'LIMON Labs',
+    tagline: {
+      en: 'The lab where every LIMON project is shown and updated.',
+      bn: 'যেখানে সব LIMON প্রজেক্ট দেখানো ও আপডেট করা হয়।',
+    },
+    description: {
+      en: 'A WebGL showcase of all my websites and projects to date — MeetBook, AddaBook, পড়াশোনা, Hisab, Fuchka Mama and more — with live links, built to feel alive on a phone.',
+      bn: 'আমার সব ওয়েবসাইট ও প্রজেক্টের WebGL প্রদর্শনী — MeetBook, আড্ডাBook, পড়াশোনা, হিসাব, ফুচকা মামাসহ সবকিছু, লাইভ লিঙ্কসহ, ফোনেই জীবন্ত অনুভূতির জন্য তৈরি।',
+    },
+    tech: ['WebGL', 'JavaScript', 'GitHub Pages'],
+    status: { en: 'Live', bn: 'লাইভ' },
+    liveUrl: 'https://mamun-q.github.io/limon-labs/',
+    gradient: '#1e3a5f',
+    monogram: 'L',
+  },
+  {
+    id: 'hisab',
+    name: 'হিসাব (Hisab)',
+    tagline: {
+      en: 'A free Bangla calculator for everyday hisab.',
+      bn: 'প্রতিদিনের হিসাবের জন্য ফ্রি বাংলা ক্যালকুলেটর।',
+    },
+    description: {
+      en: 'Income–expense hisab, GPA and CGPA calculators, an age calculator and a rupee–taka converter — simple, fast and free, designed for cheap phones and slow internet.',
+      bn: 'আয়-ব্যয়ের হিসাব, GPA ও CGPA ক্যালকুলেটর, বয়স হিসাব আর রুপি-টাকা রূপান্তর — সহজ, দ্রুত আর ফ্রি, কম দামের ফোন ও ধীর ইন্টারনেটের জন্য ডিজাইন করা।',
+    },
+    tech: ['JavaScript', 'PWA', 'GitHub Pages'],
+    status: { en: 'Live', bn: 'লাইভ' },
+    liveUrl: 'https://mamun-q.github.io/hisab/',
+    gradient: '#14532d',
+    monogram: 'হি',
+  },
+  {
+    id: 'fuchka-mama',
+    name: 'ফুচকা মামা (Fuchka Mama)',
+    tagline: {
+      en: 'A fun Bangla street-food game.',
+      bn: 'মজার বাংলা স্ট্রিট-ফুড গেম।',
+    },
+    description: {
+      en: 'Serve fuchka to hungry customers in a lively Bangla street-food game — quick rounds, chat and voice touches, made to run smoothly on an ordinary phone.',
+      bn: 'ক্ষুধার্ত খদ্দেরদের ফুচকা পরিবেশন করুন প্রাণবন্ত বাংলা স্ট্রিট-ফুড গেমে — ছোট ছোট রাউন্ড, চ্যাট আর ভয়েসের ছোঁয়া, সাধারণ ফোনেই মসৃণ চলার জন্য তৈরি।',
+    },
+    tech: ['JavaScript', 'Canvas', 'GitHub Pages'],
+    status: { en: 'Live', bn: 'লাইভ' },
+    liveUrl: 'https://mamun-q.github.io/fuchka-mama/',
+    gradient: '#7c2d12',
+    monogram: 'ফু',
+  },
+  {
+    id: 'limonhub',
+    name: 'Limonhub',
+    tagline: {
+      en: 'Verified Bangla news, three stories morning and evening.',
+      bn: 'যাচাই করা বাংলা খবর, সকালে ও সন্ধ্যায় তিনটি করে।',
+    },
+    description: {
+      en: 'A small Bangla news site publishing six verified, source-linked stories a day across ten categories — written in my own words, never invented.',
+      bn: 'ছোট্ট বাংলা সংবাদ সাইট — প্রতিদিন দশটি বিভাগে ছয়টি যাচাই করা, সূত্রসহ খবর, নিজের ভাষায় লেখা, কখনো বানানো নয়।',
+    },
+    tech: ['HTML', 'JavaScript', 'GitHub Pages'],
+    status: { en: 'Live', bn: 'লাইভ' },
+    liveUrl: 'https://mamun-q.github.io/limonhub/',
+    gradient: '#334155',
+    monogram: 'N',
   },
   {
     id: 'limon-ai',
