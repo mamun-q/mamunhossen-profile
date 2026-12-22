@@ -22,7 +22,7 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/mamun-q/MeetBook',
     image:
       'https://res.cloudinary.com/e3sdmsgs/image/upload/v1795445110/meetbook/trfaijkp9rvwvlf22uiu.jpg',
-    gradient: 'linear-gradient(135deg,#1877f2 0%,#7b61ff 60%,#c86bff 100%)',
+    gradient: '#0b3d2e',
     monogram: 'M',
   },
   {
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     status: { en: 'Live', bn: 'লাইভ' },
     liveUrl: 'https://mamun-q.github.io/addabook/',
     githubUrl: 'https://github.com/mamun-q/addabook',
-    gradient: 'linear-gradient(135deg,#6366f1 0%,#8b5cf6 55%,#d946ef 100%)',
+    gradient: '#8a5a12',
     monogram: 'আ',
   },
   {
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     tech: ['Blogger', 'Education', 'Bangla'],
     status: { en: 'Live', bn: 'লাইভ' },
     liveUrl: 'https://porashona-edu.blogspot.com/',
-    gradient: 'linear-gradient(135deg,#059669 0%,#10b981 55%,#84cc16 100%)',
+    gradient: '#14532d',
     monogram: 'প',
   },
   {
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     },
     tech: ['Android', 'Kotlin WebView', 'Gemini AI', 'Voice Interaction'],
     status: { en: 'In Development', bn: 'উন্নয়নাধীন' },
-    gradient: 'linear-gradient(135deg,#0ea5e9 0%,#6366f1 55%,#a855f7 100%)',
+    gradient: '#7c2d12',
     monogram: 'AI',
   },
   {
@@ -89,7 +89,7 @@ export const projects: Project[] = [
     },
     tech: ['Android', 'AI Agents', 'GitHub API'],
     status: { en: 'Private', bn: 'ব্যক্তিগত' },
-    gradient: 'linear-gradient(135deg,#064e3b 0%,#047857 55%,#10b981 100%)',
+    gradient: '#123524',
     monogram: 'HQ',
   },
 ];

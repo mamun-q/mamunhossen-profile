@@ -94,8 +94,8 @@ export default function ContactSection() {
     }`;
 
   return (
-    <section id="contact" className="relative scroll-mt-24 px-4 py-24 sm:px-6">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_450px_at_15%_30%,rgba(24,119,242,0.09),transparent_65%)]" />
+    <section id="contact" className="relative scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_450px_at_15%_30%,rgba(0,106,78,0.07),transparent_65%)]" />
       <div className="relative mx-auto max-w-6xl">
         <SectionHeading kicker={t('contactKicker')} title={t('contactTitle')} />
         <Reveal className="mx-auto -mt-6 mb-12 max-w-2xl text-center">
@@ -104,8 +104,8 @@ export default function ContactSection() {
 
         <div className="grid gap-6 lg:grid-cols-5">
           {/* direct contact card */}
-          <Reveal className="lg:col-span-2">
-            <div className="glass flex h-full flex-col rounded-[28px] p-7">
+          <Reveal className="min-w-0 lg:col-span-2">
+            <div className="glass flex h-full flex-col rounded-[28px] p-5 sm:p-7">
               <h3 className="font-display text-lg font-semibold text-slate-900 dark:text-white">
                 {t('directContact')}
               </h3>
@@ -126,19 +126,6 @@ export default function ContactSection() {
                 </span>
               </a>
 
-              <div className="mt-4 flex items-center gap-3.5 rounded-2xl border border-slate-900/8 p-4 dark:border-white/10">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-brand2 text-white">
-                  <Icon name="pin" className="h-5 w-5" />
-                </span>
-                <span>
-                  <span className="block text-xs tracking-wide text-slate-500 uppercase dark:text-slate-400">
-                    {t('locationLabel')}
-                  </span>
-                  <span className="block text-sm font-semibold text-slate-800 dark:text-slate-100">
-                    {profile.location[lang]}
-                  </span>
-                </span>
-              </div>
 
               <div className="mt-6 flex flex-wrap gap-2.5">
                 {socialLinks
@@ -160,7 +147,7 @@ export default function ContactSection() {
               <div className="mt-auto pt-8">
                 <img
                   src={profile.avatarUrl}
-                  alt=""
+                  alt={profile.fullName}
                   width={480}
                   height={480}
                   loading="lazy"
@@ -175,8 +162,8 @@ export default function ContactSection() {
           </Reveal>
 
           {/* form card */}
-          <Reveal delay={0.1} className="lg:col-span-3">
-            <div className="glass relative h-full rounded-[28px] p-7">
+          <Reveal delay={0.1} className="min-w-0 lg:col-span-3">
+            <div className="glass relative h-full rounded-[28px] p-5 sm:p-7">
               <AnimatePresence mode="wait">
                 {status === 'sent' ? (
                   <motion.div

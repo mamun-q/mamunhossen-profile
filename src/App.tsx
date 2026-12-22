@@ -8,7 +8,7 @@ import { Component, Suspense, lazy, useEffect, useState } from 'react';
  */
 function SectionPlaceholder() {
   return (
-    <div aria-hidden="true" className="px-4 py-24 sm:px-6">
+    <div aria-hidden="true" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl animate-pulse space-y-6">
         <div className="h-8 w-48 rounded-full bg-slate-900/10 dark:bg-white/10" />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -23,14 +23,13 @@ function SectionPlaceholder() {
 import type { ReactNode } from 'react';
 import { ContentProvider } from './content';
 import { PrefsProvider } from './prefs';
-import { BackToTop, CustomCursor, Footer, Nav } from './components/Chrome';
+import { BackToTop, Footer, Nav } from './components/Chrome';
 import Hero from './components/Hero';
 import { ProfileSection, SkillsSection, WorldSection } from './components/Sections';
 import ProjectsSection from './components/Projects';
 
 // Below-the-fold and routed views are code-split to keep the first
 // mobile load light.
-const GallerySection = lazy(() => import('./components/Gallery'));
 const ContactSection = lazy(() => import('./components/Contact'));
 const CvView = lazy(() => import('./components/CvView'));
 // The admin dashboard (and supabase-js with it) loads only on #/admin.
@@ -67,7 +66,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="mt-4 rounded-full bg-gradient-to-r from-brand to-brand2 px-5 py-2.5 text-sm font-semibold text-white"
+              className="mt-4 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white"
             >
               Reload
             </button>
@@ -121,7 +120,7 @@ function Site() {
 
   if (route === 'admin') {
     return (
-      <div className="min-h-svh bg-slate-50 text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
+      <div className="min-h-svh bg-[#f7f2e7] text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
         <Suspense fallback={<div className="min-h-svh" aria-hidden="true" />}>
           <AdminApp />
         </Suspense>
@@ -140,12 +139,11 @@ function Site() {
   }
 
   return (
-    <div className="min-h-svh bg-slate-50 text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
+    <div className="min-h-svh bg-[#f7f2e7] text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
       {/* No intro/loader overlay: on Limon's phone a full-screen
           intro layer left the page unresponsive until reload
           (2026-11-23). The site now opens directly — do not
           re-add a blocking intro. */}
-      <CustomCursor />
       <Nav />
       <main>
         <Hero />
@@ -154,7 +152,6 @@ function Site() {
         <ProjectsSection />
         <WorldSection />
         <Suspense fallback={<SectionPlaceholder />}>
-          <GallerySection />
           <ContactSection />
         </Suspense>
       </main>

@@ -9,7 +9,7 @@ export function ProfileSection() {
   const { t, lang } = usePrefs();
   const { profileCards } = useContent();
   return (
-    <section id="about" className="relative scroll-mt-24 px-4 py-24 sm:px-6">
+    <section id="about" className="relative scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
         <SectionHeading kicker={t('profileKicker')} title={t('profileTitle')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -40,15 +40,14 @@ export function SkillsSection() {
   const { t, lang } = usePrefs();
   const { skills } = useContent();
   return (
-    <section id="skills" className="relative scroll-mt-24 px-4 py-24 sm:px-6">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(800px_400px_at_50%_0%,rgba(24,119,242,0.08),transparent_65%)]" />
+    <section id="skills" className="relative scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(800px_400px_at_50%_0%,rgba(0,106,78,0.06),transparent_65%)]" />
       <div className="relative mx-auto max-w-6xl">
         <SectionHeading kicker={t('skillsKicker')} title={t('skillsTitle')} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {skills.map((skill, i) => (
             <Reveal key={skill.id} delay={(i % 3) * 0.08}>
               <article className="group glass card-hover relative h-full overflow-hidden rounded-3xl p-6">
-                <div className="absolute -top-10 -right-10 h-28 w-28 rounded-full bg-gradient-to-br from-brand/20 to-brand2/20 blur-2xl transition-opacity duration-500 group-hover:opacity-100" />
                 <div className="relative">
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand to-brand2 text-white shadow-lg shadow-brand/25">
                     <Icon name={skill.icon} className="h-6 w-6" />
@@ -105,7 +104,7 @@ export function WorldSection() {
   const { t } = usePrefs();
   const { digitalWorld, socialLinks } = useContent();
   return (
-    <section id="world" className="relative scroll-mt-24 px-4 py-24 sm:px-6">
+    <section id="world" className="relative scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
         <SectionHeading kicker={t('worldKicker')} title={t('worldTitle')} />
         <div className="grid gap-5 sm:grid-cols-2">
