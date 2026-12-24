@@ -25,6 +25,7 @@ import { ContentProvider } from './content';
 import { PrefsProvider } from './prefs';
 import { BackToTop, Footer, Nav } from './components/Chrome';
 import Hero from './components/Hero';
+import SongPromo from './components/SongPromo';
 import { ProfileSection, SkillsSection, WorldSection } from './components/Sections';
 import ProjectsSection from './components/Projects';
 
@@ -66,7 +67,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="mt-4 rounded-full bg-gradient-to-r from-brand to-brand2 px-5 py-2.5 text-sm font-semibold text-white"
+              className="mt-4 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white"
             >
               Reload
             </button>
@@ -120,7 +121,7 @@ function Site() {
 
   if (route === 'admin') {
     return (
-      <div className="min-h-svh bg-slate-50 text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
+      <div className="min-h-svh bg-[#f7f2e7] text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
         <Suspense fallback={<div className="min-h-svh" aria-hidden="true" />}>
           <AdminApp />
         </Suspense>
@@ -139,7 +140,7 @@ function Site() {
   }
 
   return (
-    <div className="min-h-svh bg-slate-50 text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
+    <div className="min-h-svh bg-[#f7f2e7] text-slate-800 transition-colors duration-500 dark:bg-ink dark:text-slate-100">
       {/* No intro/loader overlay: on Limon's phone a full-screen
           intro layer left the page unresponsive until reload
           (2026-11-23). The site now opens directly — do not
@@ -147,6 +148,7 @@ function Site() {
       <Nav />
       <main>
         <Hero />
+        <SongPromo />
         <ProfileSection />
         <SkillsSection />
         <ProjectsSection />
