@@ -5,8 +5,8 @@ export const profile = {
   brandName: 'LIMON',
   fullName: 'Md Mamun Hossen Limon',
   role: {
-    en: 'Front-End Developer, UI Designer & Creator of MeetBook',
-    bn: 'ফ্রন্ট-এন্ড ডেভেলপার, UI ডিজাইনার ও MeetBook-এর নির্মাতা',
+    en: 'Front-End Developer, UI Designer, Singer, Musician, Artist & Producer',
+    bn: 'ফ্রন্ট-এন্ড ডেভেলপার, UI ডিজাইনার, গায়ক, মিউজিশিয়ান, আর্টিস্ট ও প্রডিউসার',
   } as LText,
   tagline: {
     en: 'Building Ideas. Exploring Technology. Creating the Future.',
@@ -21,8 +21,8 @@ export const profile = {
     'https://res.cloudinary.com/e3sdmsgs/image/upload/f_auto,q_auto/v1795376234/mv9nh8ccuq9cifxcnm2b.png',
   siteUrl: 'https://mamun-q.github.io/mamunhossen-profile/',
   intro: {
-    en: "I'm Md Mamun Hossen Limon, a Bangladeshi front-end developer and UI designer, and the creator of MeetBook — a complete, mobile-first social platform made in Bangladesh with feed, friends, groups, pages, real-time chat, stories and independent AI companions. I design and build free, beautiful, genuinely usable web products end to end: AddaBook for everyday adda, পড়াশোনা (Porashona) with free chapter-wise model tests for SSC and HSC students, LIMON Labs, the Hisab calculator, Fuchka Mama and Limonhub. I work mobile-first for the phones people actually carry, in Bangla and English, and I believe powerful technology should be free and within everyone's reach.",
-    bn: 'আমি মোঃ মামুন হোসেন লিমন — বাংলাদেশি ফ্রন্ট-এন্ড ডেভেলপার ও UI ডিজাইনার, আর MeetBook-এর নির্মাতা। MeetBook বাংলাদেশে তৈরি একটি পূর্ণাঙ্গ, মোবাইল-প্রথম সোশ্যাল প্ল্যাটফর্ম — ফিড, বন্ধু, গ্রুপ, পেজ, রিয়েল-টাইম চ্যাট, স্টোরি আর স্বাধীন AI সঙ্গীসহ। আমি শুরু থেকে শেষ পর্যন্ত ফ্রি, সুন্দর আর সত্যিকারের ব্যবহারযোগ্য ওয়েব পণ্য ডিজাইন ও তৈরি করি: প্রতিদিনের আড্ডার জন্য আড্ডাBook, SSC ও HSC শিক্ষার্থীদের জন্য অধ্যায়ভিত্তিক ফ্রি মডেল টেস্টের পড়াশোনা, LIMON Labs, হিসাব ক্যালকুলেটর, ফুচকা মামা আর Limonhub। মানুষের হাতের ফোনের কথা ভেবে মোবাইল-প্রথম ডিজাইন করি, বাংলা ও ইংরেজি দুই ভাষাতেই, আর বিশ্বাস করি শক্তিশালী প্রযুক্তি সবার জন্য ফ্রি হওয়া উচিত।',
+    en: "I'm Md Mamun Hossen Limon, a Bangladeshi front-end developer, UI designer, singer, musician, artist and producer, and the creator of MeetBook — a complete, mobile-first social platform made in Bangladesh with feed, friends, groups, pages, real-time chat, stories and independent AI companions. I design and build free, beautiful, genuinely usable web products end to end: AddaBook for everyday adda, পড়াশোনা (Porashona) with free chapter-wise model tests for SSC and HSC students, LIMON Labs, the Hisab calculator, Fuchka Mama and Limonhub. I work mobile-first for the phones people actually carry, in Bangla and English, and I believe powerful technology should be free and within everyone's reach.",
+    bn: 'আমি মোঃ মামুন হোসেন লিমন — বাংলাদেশি ফ্রন্ট-এন্ড ডেভেলপার, UI ডিজাইনার, গায়ক, মিউজিশিয়ান, আর্টিস্ট ও প্রডিউসার, আর MeetBook-এর নির্মাতা। MeetBook বাংলাদেশে তৈরি একটি পূর্ণাঙ্গ, মোবাইল-প্রথম সোশ্যাল প্ল্যাটফর্ম — ফিড, বন্ধু, গ্রুপ, পেজ, রিয়েল-টাইম চ্যাট, স্টোরি আর স্বাধীন AI সঙ্গীসহ। আমি শুরু থেকে শেষ পর্যন্ত ফ্রি, সুন্দর আর সত্যিকারের ব্যবহারযোগ্য ওয়েব পণ্য ডিজাইন ও তৈরি করি: প্রতিদিনের আড্ডার জন্য আড্ডাBook, SSC ও HSC শিক্ষার্থীদের জন্য অধ্যায়ভিত্তিক ফ্রি মডেল টেস্টের পড়াশোনা, LIMON Labs, হিসাব ক্যালকুলেটর, ফুচকা মামা আর Limonhub। মানুষের হাতের ফোনের কথা ভেবে মোবাইল-প্রথম ডিজাইন করি, বাংলা ও ইংরেজি দুই ভাষাতেই, আর বিশ্বাস করি শক্তিশালী প্রযুক্তি সবার জন্য ফ্রি হওয়া উচিত।',
   } as LText,
 };
 
@@ -33,8 +33,8 @@ export const profileCards: ProfileCard[] = [
     icon: 'user',
     title: { en: 'About Me', bn: 'আমার সম্পর্কে' },
     body: {
-      en: "I'm Limon — Md Mamun Hossen Limon — a Bangladeshi front-end developer and UI designer, and the creator of MeetBook. I imagine, design and build complete digital products, from the first spark of an idea to the live product people use every day: social platforms, free education tools, calculators and games, all mobile-first and free for everyone.",
-      bn: 'আমি লিমন — মোঃ মামুন হোসেন লিমন — বাংলাদেশি ফ্রন্ট-এন্ড ডেভেলপার ও UI ডিজাইনার, আর MeetBook-এর নির্মাতা। আইডিয়ার প্রথম ঝলক থেকে মানুষের প্রতিদিন ব্যবহার করা লাইভ পণ্য পর্যন্ত পুরো যাত্রাটাই আমি নিজে কল্পনা করি, ডিজাইন করি, বানাই: সোশ্যাল প্ল্যাটফর্ম, ফ্রি শিক্ষার টুল, ক্যালকুলেটর আর গেম — সবই মোবাইল-প্রথম, সবার জন্য ফ্রি।',
+      en: "I'm Limon — Md Mamun Hossen Limon — a Bangladeshi front-end developer, UI designer, singer, musician, artist and producer, and the creator of MeetBook. His Hindi heartbreak song KHEL KHATAM, written, sung and produced by him, is on YouTube, SoundCloud, Bandcamp and Genius. I imagine, design and build complete digital products, from the first spark of an idea to the live product people use every day: social platforms, free education tools, calculators and games, all mobile-first and free for everyone.",
+      bn: 'আমি লিমন — মোঃ মামুন হোসেন লিমন — বাংলাদেশি ফ্রন্ট-এন্ড ডেভেলপার, UI ডিজাইনার, গায়ক, মিউজিশিয়ান, আর্টিস্ট ও প্রডিউসার, আর MeetBook-এর নির্মাতা। আইডিয়ার প্রথম ঝলক থেকে মানুষের প্রতিদিন ব্যবহার করা লাইভ পণ্য পর্যন্ত পুরো যাত্রাটাই আমি নিজে কল্পনা করি, ডিজাইন করি, বানাই: সোশ্যাল প্ল্যাটফর্ম, ফ্রি শিক্ষার টুল, ক্যালকুলেটর আর গেম — সবই মোবাইল-প্রথম, সবার জন্য ফ্রি।',
     },
   },
   {
