@@ -13,7 +13,7 @@ export interface SiteSettings {
 }
 
 export const settings: SiteSettings = {
-  siteUrl: 'https://mamun-q.github.io/mamunhossen-profile/',
+  siteUrl: 'https://mamunhossen.is-a.dev/',
   brandName: 'LIMON',
   defaultTheme: 'dark',
   defaultLang: 'en',

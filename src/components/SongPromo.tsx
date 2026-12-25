@@ -46,6 +46,24 @@ export default function SongPromo() {
               {bn ? 'Artist Website' : 'Artist Website'}
             </a>
           </div>
+          <p className="mx-auto mt-5 max-w-md text-xs leading-loose text-white/70">
+            {[
+              ['Bandcamp', 'https://mamunhossenlimon.bandcamp.com/track/khel-khatam'],
+              ['Genius', 'https://genius.com/Mamun-hossen-limon-khel-khatam-lyrics'],
+              ['Audiomack', 'https://audiomack.com/mamunhossenlimon/song/khel-khatam'],
+              ['ReverbNation', 'https://www.reverbnation.com/mamunhossenlimon'],
+              ['Audius', 'https://audius.co/mamunhossenlimon/khel-khatam'],
+              ['hearthis.at', 'https://hearthis.at/mamunhossenlimon/khelkhatam/'],
+              ['IMDb', 'https://www.imdb.com/name/nm19258490/'],
+            ].map(([label, href], i) => (
+              <span key={label}>
+                {i > 0 ? ' · ' : ''}
+                <a href={href} target="_blank" rel="noreferrer" className="underline decoration-amber-300/60 underline-offset-2">
+                  {label}
+                </a>
+              </span>
+            ))}
+          </p>
         </article>
       </div>
     </section>
