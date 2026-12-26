@@ -145,6 +145,23 @@ export const projects: Project[] = [
     monogram: 'AI',
   },
   {
+    id: 'mohabbat-bhi-tujhi-se',
+    name: 'Mohabbat Bhi Tujhi Se — MAMUN HOSSEN LIMON',
+    tagline: {
+      en: 'My new Hindi heartbreak song with an animated music video.',
+      bn: 'আমার নতুন হিন্দি দুঃখের গান, animated music video সহ।',
+    },
+    description: {
+      en: 'Released 26 December 2026. Written, sung and produced by me. Live on YouTube, SoundCloud, Bandcamp, Audiomack, Audius and hearthis.at; coming to Spotify, Apple Music, Facebook and Instagram on 29 December 2026.',
+      bn: 'মুক্তি ২৬ ডিসেম্বর ২০২৬। লেখা, গাওয়া ও প্রডিউস নিজেরই। YouTube, SoundCloud, Bandcamp, Audiomack, Audius ও hearthis.at-এ live; Spotify, Apple Music, Facebook ও Instagram-এ আসছে ২৯ ডিসেম্বর ২০২৬।',
+    },
+    tech: ['Music', 'Hindi Song', 'Animated Video'],
+    status: { en: 'Live', bn: 'লাইভ' },
+    liveUrl: 'https://youtu.be/Cn4-ydRFLYA',
+    gradient: 'linear-gradient(135deg,#1e1b4b 0%,#6d28d9 55%,#db2777 100%)',
+    monogram: '♪',
+  },
+  {
     id: 'khel-khatam',
     name: 'KHEL KHATAM — MAMUN HOSSEN LIMON',
     tagline: {
