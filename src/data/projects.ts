@@ -152,7 +152,7 @@ export const projects: Project[] = [
       bn: 'আমার নতুন হিন্দি দুঃখের গান, animated music video সহ।',
     },
     description: {
-      en: 'Released 26 December 2026. Written, sung and produced by me. Live on Spotify (https://open.spotify.com/album/1GnQfybiIKkjefhffGn3yg), YouTube, Anghami, Meta and SoundCloud; Deezer delivered, Apple Music and Amazon waiting.',
+      en: 'Released 26 December 2026. Written, sung and produced by me. Spotify: https://open.spotify.com/album/1GnQfybiIKkjefhffGn3yg Spotify artist: https://open.spotify.com/artist/6gu3o6oYNIS8u9PnoBZpaK YouTube: https://youtu.be/Cn4-ydRFLYA Genius: https://genius.com/Mamun-hossen-limon-mohabbat-bhi-tujhi-se-lyrics MusicBrainz: https://musicbrainz.org/release/0051e78a-d814-4695-af75-ff8dddd1af48 Also live on Anghami, Meta and SoundCloud; Deezer delivered, Apple Music and Amazon waiting.',
       bn: 'মুক্তি ২৬ ডিসেম্বর ২০২৬। লেখা, গাওয়া ও প্রডিউস নিজেরই। Spotify, YouTube, Anghami, Meta ও SoundCloud-এ live; Deezer delivered, Apple Music ও Amazon waiting।',
     },
     tech: ['Music', 'Hindi Song', 'Animated Video'],
