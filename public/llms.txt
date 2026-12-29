@@ -1,6 +1,6 @@
 # Md Mamun Hossen Limon
 
-> Official profile of Md Mamun Hossen Limon — Bangladeshi front-end developer, UI designer, singer, musician, artist and producer. Creator of MeetBook, AddaBook, পড়াশোনা (Porashona), LIMON Labs, Hisab, Fuchka Mama, Dhaka World and Limonhub, and of the Hindi heartbreak songs Mohabbat Bhi Tujhi Se and KHEL KHATAM (artist name MAMUN HOSSEN LIMON). Mohabbat Bhi Tujhi Se, released 26 December 2026, is on YouTube, SoundCloud, Bandcamp, Audiomack, Audius and hearthis.at, coming to Spotify and Apple Music on 29 December 2026.
+> Official profile of Md Mamun Hossen Limon — Bangladeshi front-end developer, UI designer, singer, musician, artist and producer. Creator of MeetBook, AddaBook, পড়াশোনা (Porashona), LIMON Labs, Hisab, Fuchka Mama, Dhaka World and Limonhub, and of the Hindi heartbreak songs Mohabbat Bhi Tujhi Se and KHEL KHATAM (artist name MAMUN HOSSEN LIMON). Mohabbat Bhi Tujhi Se, released 26 December 2026, is live on Spotify (https://open.spotify.com/album/1GnQfybiIKkjefhffGn3yg), YouTube, Anghami, Meta and SoundCloud; Deezer delivered, Apple Music and Amazon waiting.
 
 ## Main pages
 - [Profile home](https://mamunhossen.is-a.dev/)
@@ -13,6 +13,7 @@
 - [Fuchka Mama](https://mamun-q.github.io/fuchka-mama/)
 - [Dhaka World](https://mamun-q.github.io/dhaka-world/)
 - [Limonhub](https://limonhub.wordpress.com/)
+- [Mohabbat Bhi Tujhi Se on Spotify](https://open.spotify.com/album/1GnQfybiIKkjefhffGn3yg)
 - [Mohabbat Bhi Tujhi Se on YouTube](https://youtu.be/Cn4-ydRFLYA)
 - [Mohabbat Bhi Tujhi Se on SoundCloud](https://soundcloud.com/mamunhossenlimon/mohabbat-bhi-tujhi-se)
 - [Mohabbat Bhi Tujhi Se on Bandcamp](https://mamunhossenlimon.bandcamp.com/track/mohabbat-bhi-tujhi-se)

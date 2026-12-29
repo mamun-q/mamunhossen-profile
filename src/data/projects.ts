@@ -152,8 +152,8 @@ export const projects: Project[] = [
       bn: 'আমার নতুন হিন্দি দুঃখের গান, animated music video সহ।',
     },
     description: {
-      en: 'Released 26 December 2026. Written, sung and produced by me. Live on YouTube, SoundCloud, Bandcamp, Audiomack, Audius and hearthis.at; coming to Spotify, Apple Music, Facebook and Instagram on 29 December 2026.',
-      bn: 'মুক্তি ২৬ ডিসেম্বর ২০২৬। লেখা, গাওয়া ও প্রডিউস নিজেরই। YouTube, SoundCloud, Bandcamp, Audiomack, Audius ও hearthis.at-এ live; Spotify, Apple Music, Facebook ও Instagram-এ আসছে ২৯ ডিসেম্বর ২০২৬।',
+      en: 'Released 26 December 2026. Written, sung and produced by me. Live on Spotify (https://open.spotify.com/album/1GnQfybiIKkjefhffGn3yg), YouTube, Anghami, Meta and SoundCloud; Deezer delivered, Apple Music and Amazon waiting.',
+      bn: 'মুক্তি ২৬ ডিসেম্বর ২০২৬। লেখা, গাওয়া ও প্রডিউস নিজেরই। Spotify, YouTube, Anghami, Meta ও SoundCloud-এ live; Deezer delivered, Apple Music ও Amazon waiting।',
     },
     tech: ['Music', 'Hindi Song', 'Animated Video'],
     status: { en: 'Live', bn: 'লাইভ' },
